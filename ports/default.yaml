@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Non-Standard Port Documentation and Exposure Awareness"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find public documentation and indexed references mentioning common alternate service ports, such as 8080, 8443, 9000, and 3000."
   impact: "Unexpected public services may lack the hardening applied to primary web services. Search results are incomplete indicators and do not verify reachability."
   remediation: "Restrict non-public services through firewall rules, authentication, and network segmentation. Avoid exposing administrative panels or internal services to public networks."

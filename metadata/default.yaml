@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Metadata Policy and Documentation Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find metadata standards, data classification guidance, document-management references, and public metadata documentation."
   impact: "Document metadata can unintentionally reveal personal or operational information. These queries search policy terms, not personal identifiers or author records."
   remediation: "Review metadata before publishing files, strip unnecessary personal metadata, and define clear data-classification rules."

@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Authentication and Login Documentation Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find sign-in help pages, identity documentation, SSO guidance, and user authentication instructions."
   impact: "Unexpectedly indexed authentication documentation may disclose identity workflows. Finding a login page is not evidence of a weakness."
   remediation: "Protect authentication endpoints with secure configuration, MFA, rate limiting, and separation between public help pages and administrative access."
