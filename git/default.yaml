@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"version control policy\""
-    - "site:{{domain}} \"source control\""
-    - "site:{{domain}} \"contributing guide\""
-    - "site:{{domain}} \"repository guidelines\""
+    - 'site:{{domain}} "version control policy"'
+    - 'site:{{domain}} "source control"'
+    - 'site:{{domain}} "contributing guide"'
+    - 'site:{{domain}} "repository guidelines"'

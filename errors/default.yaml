@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"error handling\""
-    - "site:{{domain}} \"troubleshooting guide\""
-    - "site:{{domain}} \"status codes\""
-    - "site:{{domain}} \"HTTP errors\""
+    - 'site:{{domain}} "error handling"'
+    - 'site:{{domain}} "troubleshooting guide"'
+    - 'site:{{domain}} "status codes"'
+    - 'site:{{domain}} "HTTP errors"'

@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} filetype:pdf"
-    - "site:{{domain}} filetype:docx"
-    - "site:{{domain}} filetype:pptx"
-    - "site:{{domain}} filetype:rtf"
+    - 'site:{{domain}} filetype:pdf'
+    - 'site:{{domain}} filetype:docx'
+    - 'site:{{domain}} filetype:pptx'
+    - 'site:{{domain}} filetype:rtf'

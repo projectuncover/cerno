@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"endpoint reference\""
-    - "site:{{domain}} \"API endpoint\""
-    - "site:{{domain}} \"REST API\""
-    - "site:{{domain}} \"available endpoints\""
+    - 'site:{{domain}} "endpoint reference"'
+    - 'site:{{domain}} "API endpoint"'
+    - 'site:{{domain}} "REST API"'
+    - 'site:{{domain}} "available endpoints"'

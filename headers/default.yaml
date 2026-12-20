@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"security headers\""
-    - "site:{{domain}} \"Content-Security-Policy\""
-    - "site:{{domain}} \"Strict-Transport-Security\""
-    - "site:{{domain}} \"HTTP response headers\""
+    - 'site:{{domain}} "security headers"'
+    - 'site:{{domain}} "Content-Security-Policy"'
+    - 'site:{{domain}} "Strict-Transport-Security"'
+    - 'site:{{domain}} "HTTP response headers"'
