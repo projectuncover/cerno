@@ -180,31 +180,13 @@ The existence of indexed information does not imply permission to access, collec
 
 ## Contributing
 
-Contributions are welcome.
-
-Cerno aims to grow through carefully reviewed, structured, and reproducible security research contributions.
-
-Before submitting a contribution:
-
-1. Check whether the technique already exists.
-2. Use the existing category structure.
-3. Provide a clear description and intended purpose.
-4. Include references or supporting evidence where available.
-5. Identify placeholders and required variables.
-6. State verification and effectiveness accurately.
-7. Ensure the contribution does not expose sensitive information or facilitate unauthorized access.
-
-Keep contributions focused, technically accurate, and easy to maintain.
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the repository structure, YAML format, severity levels, validation checklist, and pull request guidelines.
 
 ---
 
 ## Disclaimer
 
-Cerno is provided for educational purposes, defensive security research, and authorized security assessments.
-
-The maintainers are not responsible for misuse of the information contained in this repository.
-
-Users are solely responsible for complying with applicable laws, regulations, search engine terms, and assessment authorization requirements.
+Use Cerno only for authorized security research and defensive purposes. Read [DISCLAIMER.md](DISCLAIMER.md) for the full responsible-use, warranty, and third-party service disclaimer.
 
 ---
 
