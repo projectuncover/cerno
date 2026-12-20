@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Public Document Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find intended public reports, policies, manuals, and other documents published in common document formats."
   impact: "Unintended indexing may expose internal documents or personal information. Review each result manually and do not bulk collect documents."
   remediation: "Review publication permissions, remove sensitive metadata and personal information, and use appropriate access controls for internal documents."

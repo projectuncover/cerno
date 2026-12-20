@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Error Handling Documentation Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find support documentation, troubleshooting guides, status-code explanations, and public error-handling references."
   impact: "Detailed diagnostic output can reveal implementation details. These starter searches target documentation phrases rather than stack traces, debug pages, or live error disclosures."
   remediation: "Disable production debug output, return generic client errors, and keep detailed diagnostics in access-controlled logs."
