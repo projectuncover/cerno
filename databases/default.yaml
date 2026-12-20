@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"database documentation\""
-    - "site:{{domain}} \"database security\""
-    - "site:{{domain}} \"data governance\""
-    - "site:{{domain}} \"data dictionary\""
+    - 'site:{{domain}} "database documentation"'
+    - 'site:{{domain}} "database security"'
+    - 'site:{{domain}} "data governance"'
+    - 'site:{{domain}} "data dictionary"'

@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"configuration guide\""
-    - "site:{{domain}} \"configuration reference\""
-    - "site:{{domain}} \"installation settings\""
-    - "site:{{domain}} \"deployment configuration\""
+    - 'site:{{domain}} "configuration guide"'
+    - 'site:{{domain}} "configuration reference"'
+    - 'site:{{domain}} "installation settings"'
+    - 'site:{{domain}} "deployment configuration"'

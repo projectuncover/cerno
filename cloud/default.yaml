@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"cloud architecture\""
-    - "site:{{domain}} \"cloud security\""
-    - "site:{{domain}} \"cloud services\""
-    - "site:{{domain}} \"deployment guide\""
+    - 'site:{{domain}} "cloud architecture"'
+    - 'site:{{domain}} "cloud security"'
+    - 'site:{{domain}} "cloud services"'
+    - 'site:{{domain}} "deployment guide"'

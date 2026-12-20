@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"backup policy\""
-    - "site:{{domain}} \"backup retention\""
-    - "site:{{domain}} \"disaster recovery\""
-    - "site:{{domain}} \"business continuity\""
+    - 'site:{{domain}} "backup policy"'
+    - 'site:{{domain}} "backup retention"'
+    - 'site:{{domain}} "disaster recovery"'
+    - 'site:{{domain}} "business continuity"'

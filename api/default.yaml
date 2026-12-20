@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"API documentation\""
-    - "site:{{domain}} \"OpenAPI\""
-    - "site:{{domain}} \"Swagger\""
-    - "site:{{domain}} \"developer portal\""
+    - 'site:{{domain}} "API documentation"'
+    - 'site:{{domain}} "OpenAPI"'
+    - 'site:{{domain}} "Swagger"'
+    - 'site:{{domain}} "developer portal"'
