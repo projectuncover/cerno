@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Cloud Documentation Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Discovery of public cloud architecture, service, and security documentation associated with a domain."
   impact: "Unintended publication may disclose architecture or service relationships. These queries do not seek cloud credentials, keys, or private storage objects."
   remediation: "Review public cloud documentation, restrict management interfaces, and keep secrets and tenant-specific configuration out of public content."

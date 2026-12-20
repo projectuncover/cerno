@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for API Documentation Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Discovery of public API references, OpenAPI/Swagger documentation, and developer resources published on an authorized domain."
   impact: "Unexpectedly indexed API documentation can disclose endpoint names, data models, or integration details."
   remediation: "Restrict internal API documentation, require appropriate access controls, and keep public specifications limited to intended interfaces."
