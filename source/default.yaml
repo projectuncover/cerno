@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} filetype:js"
-    - "site:{{domain}} \"source code\""
-    - "site:{{domain}} \"developer documentation\""
-    - "site:{{domain}} \"release notes\""
+    - 'site:{{domain}} filetype:js'
+    - 'site:{{domain}} "source code"'
+    - 'site:{{domain}} "developer documentation"'
+    - 'site:{{domain}} "release notes"'

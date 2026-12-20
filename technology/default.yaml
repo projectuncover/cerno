@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"Powered by\""
-    - "site:{{domain}} \"Built with\""
-    - "site:{{domain}} \"technology stack\""
-    - "site:{{domain}} \"platform documentation\""
+    - 'site:{{domain}} "Powered by"'
+    - 'site:{{domain}} "Built with"'
+    - 'site:{{domain}} "technology stack"'
+    - 'site:{{domain}} "platform documentation"'

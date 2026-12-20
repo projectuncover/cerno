@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"token expiration\""
-    - "site:{{domain}} \"token rotation\""
-    - "site:{{domain}} \"token revocation\""
-    - "site:{{domain}} \"API authentication\""
+    - 'site:{{domain}} "token expiration"'
+    - 'site:{{domain}} "token rotation"'
+    - 'site:{{domain}} "token revocation"'
+    - 'site:{{domain}} "API authentication"'

@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}}"
-    - "site:{{domain}} -www"
-    - "site:{{domain}} \"staging\""
-    - "site:{{domain}} \"status\""
+    - 'site:{{domain}}'
+    - 'site:{{domain}} -www'
+    - 'site:{{domain}} "staging"'
+    - 'site:{{domain}} "status"'

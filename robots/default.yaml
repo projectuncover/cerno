@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} filetype:txt \"Disallow:\""
-    - "site:{{domain}} \"robots.txt\""
-    - "site:{{domain}} \"sitemap.xml\""
-    - "site:{{domain}} \"crawler policy\""
+    - 'site:{{domain}} filetype:txt "Disallow:"'
+    - 'site:{{domain}} "robots.txt"'
+    - 'site:{{domain}} "sitemap.xml"'
+    - 'site:{{domain}} "crawler policy"'
