@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Indexed Hostname and Subdomain Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find indexed pages and service references associated with an authorized root domain. Search coverage is not a complete subdomain inventory."
   impact: "Unknown or forgotten hostnames may be unmanaged or outdated. Search results can be incomplete, stale, or unrelated to currently active infrastructure."
   remediation: "Maintain an authoritative asset inventory, retire unused hostnames, and apply consistent security controls across subdomains."

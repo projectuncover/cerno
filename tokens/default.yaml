@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Token Policy and Lifecycle Awareness"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find token lifecycle policies, API authentication documentation, expiry guidance, and revocation instructions."
   impact: "Exposed tokens can grant unauthorized access. The starter intentionally avoids searches for token strings, bearer values, API keys, or session secrets."
   remediation: "Revoke and rotate exposed tokens, keep secrets out of client-side code and public repositories, and enforce short lifetimes and least privilege."

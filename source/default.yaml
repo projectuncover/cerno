@@ -4,6 +4,7 @@ info:
   name: "Default Google Dorks for Public Source and Asset Reference Discovery"
   author: ProjectUncover
   effectiveness: unknown
+  severity: info
   description: "Find public source-code documentation, JavaScript asset references, and developer resources intended for publication."
   impact: "Client-side assets can reveal implementation details. This starter avoids targeted queries for source maps, private source archives, or secret material."
   remediation: "Minimize sensitive information in client-side code, review build artifacts, and keep private source and debug artifacts out of public deployments."
