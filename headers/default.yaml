@@ -1,0 +1,19 @@
+id: headers-default
+
+info:
+  name: "Default Google Dorks for HTTP Security Header Documentation"
+  author: ProjectUncover
+  effectiveness: unknown
+  description: "Find security-header policies, Content Security Policy guidance, and documentation for HTTP response behavior."
+  impact: "Documentation may reveal intended security controls, but search results cannot confirm headers actually returned by a live service."
+  remediation: "Validate real response headers through authorized testing and deploy an appropriate, reviewed security-header policy."
+  reference:
+    - "https://developers.google.com/search/docs/monitor-debug/search-operators"
+  tags: [headers, http, security]
+
+http:
+  dork:
+    - "site:{{domain}} \"security headers\""
+    - "site:{{domain}} \"Content-Security-Policy\""
+    - "site:{{domain}} \"Strict-Transport-Security\""
+    - "site:{{domain}} \"HTTP response headers\""

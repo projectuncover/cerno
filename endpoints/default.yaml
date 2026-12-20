@@ -1,0 +1,19 @@
+id: endpoints-default
+
+info:
+  name: "Default Google Dorks for Endpoint Documentation Discovery"
+  author: ProjectUncover
+  effectiveness: unknown
+  description: "Find endpoint reference pages, route documentation, API guides, and integration examples."
+  impact: "Internal endpoint documentation can reveal application structure. Search results do not establish whether an endpoint is live or vulnerable."
+  remediation: "Keep internal route inventories private, authenticate sensitive endpoints, and publish only intended API references."
+  reference:
+    - "https://developers.google.com/search/docs/monitor-debug/search-operators"
+  tags: [endpoints, routes, api-documentation]
+
+http:
+  dork:
+    - "site:{{domain}} \"endpoint reference\""
+    - "site:{{domain}} \"API endpoint\""
+    - "site:{{domain}} \"REST API\""
+    - "site:{{domain}} \"available endpoints\""
