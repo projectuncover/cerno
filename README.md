@@ -192,9 +192,15 @@ Use Cerno only for authorized security research and defensive purposes. Read [DI
 
 ## License
 
-No license has currently been designated for this repository.
+Unless otherwise noted, the original Cerno knowledge base content in this repository—including its documentation and the selection and arrangement of its query collection—is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
-Unless a license is explicitly provided, no permission to reuse or redistribute original Cerno content is granted. Third-party materials remain subject to their respective licenses and terms.
+You are free to share and adapt this material, including for commercial purposes, provided you give appropriate credit, link to the license, and indicate if changes were made.
+
+- [Read the full license](LICENSE)
+- [CC BY 4.0 deed](https://creativecommons.org/licenses/by/4.0/)
+- SPDX identifier: `CC-BY-4.0`
+
+Third-party materials, trademarks, logos, and content identified as belonging to others are not relicensed by this notice and remain subject to their respective rights and terms. Only material for which ProjectUncover has the necessary rights is offered under this license.
 
 ---
 
