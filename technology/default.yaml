@@ -1,0 +1,19 @@
+id: technology-default
+
+info:
+  name: "Default Google Dorks for Technology Stack and Platform Reference Discovery"
+  author: ProjectUncover
+  effectiveness: unknown
+  description: "Find technology descriptions, platform documentation, product references, and public implementation notes."
+  impact: "Technology disclosures can help prioritize research, but search results do not prove a component is deployed or vulnerable."
+  remediation: "Keep software inventories current, remove unnecessary version disclosures, and maintain supported software versions."
+  reference:
+    - "https://developers.google.com/search/docs/monitor-debug/search-operators"
+  tags: [technology, fingerprinting, stack]
+
+http:
+  dork:
+    - "site:{{domain}} \"Powered by\""
+    - "site:{{domain}} \"Built with\""
+    - "site:{{domain}} \"technology stack\""
+    - "site:{{domain}} \"platform documentation\""

@@ -1,0 +1,19 @@
+id: robots-default
+
+info:
+  name: "Default Google Dorks for Robots and Crawler Policy Discovery"
+  author: ProjectUncover
+  effectiveness: unknown
+  description: "Find robots.txt references, crawler policy text, and sitemap documentation published for a domain."
+  impact: "Crawler directives can reveal URL patterns intended to guide indexing; they are not access controls and should never be used to protect sensitive resources."
+  remediation: "Do not rely on robots.txt for confidentiality. Require authentication for private resources and keep sensitive URLs out of public links and sitemaps."
+  reference:
+    - "https://developers.google.com/search/docs/monitor-debug/search-operators"
+  tags: [robots, crawlability, indexing]
+
+http:
+  dork:
+    - "site:{{domain}} filetype:txt \"Disallow:\""
+    - "site:{{domain}} \"robots.txt\""
+    - "site:{{domain}} \"sitemap.xml\""
+    - "site:{{domain}} \"crawler policy\""
