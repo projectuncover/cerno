@@ -118,6 +118,10 @@ Use a clear title and explain:
 
 Small, focused pull requests are easier to review. Maintainers may request changes or decline contributions that lack evidence, duplicate existing material, or create privacy, security, or licensing concerns.
 
+## Licensing contributions
+
+By submitting a contribution, you confirm that you have the right to submit it and agree that, if accepted, your original contribution will be made available under the repository's **CC BY 4.0** license. Do not submit third-party material unless its license permits the intended reuse and the source and license are clearly identified. If a contribution must carry different terms, disclose this before submitting it; maintainers may decline material that cannot be distributed consistently with the repository license.
+
 ## Responsible disclosure
 
 Do not publish details of an actual vulnerability, private report, exposed secret, or personal-data incident in a pull request. Follow the repository's private reporting instructions or contact the maintainers through an appropriate private channel.
