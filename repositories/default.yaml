@@ -1,0 +1,19 @@
+id: repositories-default
+
+info:
+  name: "Default Google Dorks for Public Repository Reference Discovery"
+  author: ProjectUncover
+  effectiveness: unknown
+  description: "Find public repository pages, project documentation, README references, and code-hosting references associated with an organization."
+  impact: "Public repositories may contain unintended internal information. This starter searches repository references and documentation, not credentials, tokens, or secret values."
+  remediation: "Review public repository scope, scan for secrets before publication, and remove sensitive data while rotating any exposed credentials."
+  reference:
+    - "https://developers.google.com/search/docs/monitor-debug/search-operators"
+  tags: [repositories, github, code-hosting]
+
+http:
+  dork:
+    - "site:github.com \"{{domain}}\""
+    - "site:github.com \"{{domain}}\" \"README\""
+    - "site:gitlab.com \"{{domain}}\""
+    - "site:{{domain}} \"public repository\""

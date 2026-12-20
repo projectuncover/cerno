@@ -1,0 +1,19 @@
+id: infrastructure-default
+
+info:
+  name: "Default Google Dorks for Infrastructure Documentation Discovery"
+  author: ProjectUncover
+  effectiveness: unknown
+  description: "Find infrastructure overviews, hosting documentation, network architecture descriptions, and deployment guides."
+  impact: "Unintended publication may expose high-level architecture or operational relationships. These queries avoid private infrastructure credentials or management interfaces."
+  remediation: "Sanitize public architecture documents, restrict management planes, and keep internal network diagrams access-controlled."
+  reference:
+    - "https://developers.google.com/search/docs/monitor-debug/search-operators"
+  tags: [infrastructure, architecture, deployment]
+
+http:
+  dork:
+    - "site:{{domain}} \"infrastructure overview\""
+    - "site:{{domain}} \"network architecture\""
+    - "site:{{domain}} \"hosting architecture\""
+    - "site:{{domain}} \"deployment architecture\""
