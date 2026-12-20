@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"infrastructure overview\""
-    - "site:{{domain}} \"network architecture\""
-    - "site:{{domain}} \"hosting architecture\""
-    - "site:{{domain}} \"deployment architecture\""
+    - 'site:{{domain}} "infrastructure overview"'
+    - 'site:{{domain}} "network architecture"'
+    - 'site:{{domain}} "hosting architecture"'
+    - 'site:{{domain}} "deployment architecture"'

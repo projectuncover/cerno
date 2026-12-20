@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"metadata policy\""
-    - "site:{{domain}} \"data classification\""
-    - "site:{{domain}} \"document management\""
-    - "site:{{domain}} \"information governance\""
+    - 'site:{{domain}} "metadata policy"'
+    - 'site:{{domain}} "data classification"'
+    - 'site:{{domain}} "document management"'
+    - 'site:{{domain}} "information governance"'

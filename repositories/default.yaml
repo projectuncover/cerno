@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:github.com \"{{domain}}\""
-    - "site:github.com \"{{domain}}\" \"README\""
-    - "site:gitlab.com \"{{domain}}\""
-    - "site:{{domain}} \"public repository\""
+    - 'site:github.com "{{domain}}"'
+    - 'site:github.com "{{domain}}" "README"'
+    - 'site:gitlab.com "{{domain}}"'
+    - 'site:{{domain}} "public repository"'

@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"security hardening\""
-    - "site:{{domain}} \"secure configuration\""
-    - "site:{{domain}} \"configuration review\""
-    - "site:{{domain}} \"security baseline\""
+    - 'site:{{domain}} "security hardening"'
+    - 'site:{{domain}} "secure configuration"'
+    - 'site:{{domain}} "configuration review"'
+    - 'site:{{domain}} "security baseline"'

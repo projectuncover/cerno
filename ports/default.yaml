@@ -13,9 +13,9 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"8080\""
-    - "site:{{domain}} \"8443\""
-    - "site:{{domain}} \"9000\""
-    - "site:{{domain}} \"3000\""
-    - "site:{{domain}}:8080"
-    - "site:{{domain}}:8443"
+    - 'site:{{domain}} "8080"'
+    - 'site:{{domain}} "8443"'
+    - 'site:{{domain}} "9000"'
+    - 'site:{{domain}} "3000"'
+    - 'site:{{domain}}:8080'
+    - 'site:{{domain}}:8443'

@@ -13,7 +13,7 @@ info:
 
 http:
   dork:
-    - "site:{{domain}} \"sign in\""
-    - "site:{{domain}} \"login\""
-    - "site:{{domain}} \"single sign-on\""
-    - "site:{{domain}} \"authentication guide\""
+    - 'site:{{domain}} "sign in"'
+    - 'site:{{domain}} "login"'
+    - 'site:{{domain}} "single sign-on"'
+    - 'site:{{domain}} "authentication guide"'
