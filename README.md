@@ -156,5 +156,6 @@ Third-party materials, trademarks, logos, and content identified as belonging to
 
 <p align="center">
   <strong>Cerno</strong><br>
-  Part of <strong>ProjectUncover</strong>
+  © <strong>ProjectUncover</strong>
+  <strong>2026</strong>
 </p>
