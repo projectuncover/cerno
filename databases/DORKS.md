@@ -37,7 +37,7 @@ site:{{domain}} "sqlite" "postgresql"
 Find pages that mention database dumps.
 
 ```text
-site:{{domain}} "database" "dump
+site:{{domain}} "database" "dump"
 ```
 
 **Validation:** Not independently verified.
