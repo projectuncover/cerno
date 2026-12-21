@@ -2,128 +2,102 @@
 
 Thank you for helping improve Cerno.
 
-Cerno is a community-oriented knowledge base of Google search queries and search operators for authorized security research, defensive reconnaissance, and exposure management. Contributions should be accurate, reproducible, clearly documented, and safe to publish.
+Cerno is a community-maintained collection of Google search queries and search operators for authorized security research, defensive reconnaissance, and exposure management. The priority is quality over quantity: every accepted dork should be understandable, relevant, non-duplicated, and supported by evidence whenever possible.
 
-## Scope
+## The simplest way to contribute
 
-Useful contributions include:
+You do not need to edit Markdown files or know Git.
 
-- New search queries for an existing category.
-- Improvements to descriptions, impact notes, and remediation guidance.
-- Corrections to query syntax or YAML metadata.
-- References to authoritative documentation.
-- Updates reflecting changes in search-engine behavior.
-- Documentation improvements and typo fixes.
+To suggest a new dork, open a GitHub Issue in this repository and identify the category where it belongs. The maintainers will review the suggestion and, if accepted, add it to that category's `DORKS.md`.
 
-Do not submit material intended to collect passwords, access tokens, session cookies, private keys, personal information, confidential documents, database contents, or other sensitive data. Do not include real secrets, private vulnerability reports, or information obtained outside an authorized scope.
+Before submitting, check that the query is not already present in the selected category or elsewhere in the repository.
 
-## Repository structure
+## What every suggestion must include
 
-Use the existing category directories. Do not create a duplicate category or rename an established directory without discussing it first.
+Please provide:
 
-Each category contains:
+1. **Category** — the existing Cerno category where the dork belongs.
+2. **Title** — a short, descriptive heading.
+3. **Description** — what the query searches for, in plain language.
+4. **Purpose** — what the query is useful for and why it belongs in Cerno.
+5. **Exact dork** — the search query, including placeholders such as `{{domain}}` where appropriate.
+6. **Evidence** — concrete, reproducible information showing whether the query returns relevant results.
+7. **Limitations** — search engine used, known operator limitations, false positives, or other relevant caveats.
 
-- `README.md` — introduction, purpose, contents, impact, remediation, and usage notes.
-- `default.yaml` — starter query definitions and their metadata.
+## Evidence and verification
 
-## YAML format
+Cerno aims to distinguish plausible-looking syntax from queries that have actually been shown to work.
 
-Keep entries consistent with the existing structure:
+When testing a dork, include as much of the following as can safely be shared:
 
-```yaml
-id: example-default
+- Search engine and date tested.
+- Confirmation that the domain or asset was owned by you or explicitly authorized for the test.
+- A short summary of the relevant result observed.
+- A sanitized screenshot or other reproducible evidence, where appropriate.
+- Any limitations, inconsistent behavior, or false positives.
 
-info:
-  name: 'Example Google Dorks'
-  author: ProjectUncover
-  effectiveness: unknown
-  severity: info
-  description: 'Describe what the query is intended to find.'
-  impact: 'Explain the potential security impact without claiming an unverified finding.'
-  remediation: 'Provide practical defensive guidance.'
-  reference:
-    - 'https://developers.google.com/search/docs/monitor-debug/search-operators'
-  tags: [example, documentation]
+Never attach credentials, access tokens, session cookies, private keys, personal information, confidential documents, database contents, or other sensitive material as evidence. Redact result details that should not be made public.
 
-http:
-  dork:
-    - 'site:{{domain}} "example phrase"'
-    - 'site:{{domain}} filetype:pdf'
+If concrete evidence is not available, say so. A suggestion may be discussed as unverified, but it must not be presented or labelled as a verified, effective query without supporting evidence. Maintainers may defer or decline suggestions that cannot be reproduced.
+
+## Duplicate and quality checks
+
+Before a dork is accepted, maintainers and contributors should check:
+
+- Whether the same query already exists in the category.
+- Whether an equivalent query already exists in another category.
+- Whether the title and description accurately explain the query.
+- Whether the query serves a clear research or defensive purpose.
+- Whether the operators and syntax are valid for the stated search engine, or clearly marked as experimental or unverified.
+- Whether the evidence supports the claims made.
+- Whether the material can be shared without exposing sensitive data or violating third-party rights.
+
+Minor wording differences do not necessarily make a query unique. Avoid adding duplicates just to increase the number of entries.
+
+## Markdown format
+
+Each category has two files:
+
+- `README.md` — category introduction, purpose, and usage guidance.
+- `DORKS.md` — the category's titles, descriptions, queries, and validation notes.
+
+Add each dork to the relevant `DORKS.md` using this simple format:
+
+```markdown
+## Descriptive dork title
+
+**Description:** Explain what the query searches for.
+
+**Purpose:** Explain what the query helps a researcher identify.
+
+```text
+site:{{domain}} "example phrase"
 ```
 
-### Field guidance
+**Validation:** Tested / Not independently verified.
+**Evidence:** Briefly describe the test evidence or link to a sanitized attachment.
+```
 
-| Field | Guidance |
-|---|---|
-| `id` | Unique, stable identifier. Use lowercase kebab-case. |
-| `name` | Short, descriptive title. |
-| `author` | Contributor or project name. |
-| `effectiveness` | Evidence-based assessment of how consistently the query produces useful results. Use `unknown` until it has been tested and documented. |
-| `severity` | Potential severity associated with the type of exposure being investigated. Allowed values: `info`, `low`, `medium`, `high`, `critical`. |
-| `description` | Explain the query's purpose and scope. |
-| `impact` | Describe what an unintended exposure could mean. Do not infer a vulnerability from search syntax alone. |
-| `remediation` | Give defensive steps to reduce or address the exposure. |
-| `reference` | Link authoritative or otherwise relevant supporting material. |
-| `tags` | Add concise, relevant classification tags. |
-| `http.dork` | List the search queries as YAML strings. |
+Keep queries easy to copy. Do not add backslashes to escape ordinary double quotes inside the fenced query block.
 
-### Severity values
+## Existing categories
 
-Severity and effectiveness are different fields.
-
-- `info` — informational lead; no security impact has been established.
-- `low` — limited potential impact or exposure under specific conditions.
-- `medium` — meaningful impact that depends on context or additional conditions.
-- `high` — significant potential impact on confidentiality, integrity, or availability.
-- `critical` — severe potential impact, such as broad compromise or exposure of highly sensitive assets.
-
-These values are not a rating of how well Google returns results. Set severity based on the potential impact of the exposure being described. Search results alone do not prove that the exposure exists or is exploitable.
-
-### Effectiveness
-
-Use `unknown` when a query has not been tested or when there is not enough evidence to assess it. Do not invent test dates, success rates, or verification results. When reporting effectiveness, document the search engine, test date, scope, and observed limitations where practical.
-
-### Query style
-
-- Use `{{domain}}` for domain placeholders where appropriate.
-- Use single-quoted YAML strings around dorks that contain double quotes. Do not escape those double quotes with backslashes.
-- Prefer documented search operators where possible.
-- Clearly label undocumented, experimental, or unverified syntax.
-- Keep queries focused and explain their limitations.
-- Do not use a query to collect or expose secrets, credentials, personal data, or confidential material.
-
-## Validation checklist
-
-Before submitting a pull request:
-
-1. Confirm the query belongs in the selected category.
-2. Check that the YAML is valid and follows the existing schema.
-3. Check that the `id` is unique.
-4. Confirm that placeholders are clearly identified.
-5. Verify references and describe operator support accurately.
-6. Keep `effectiveness: unknown` unless testing evidence supports another value.
-7. Choose severity based on potential impact, not query popularity.
-8. Remove secrets, personal data, and third-party material that cannot be redistributed.
-9. Update the category README when the new content changes its scope or usage guidance.
+Use the current directory structure. Do not create duplicate categories or rename existing directories without discussing the change first.
 
 ## Pull requests
 
-Use a clear title and explain:
+Pull requests are welcome for direct documentation improvements, query corrections, and other focused changes. A pull request adding a dork should include the same information required for an Issue suggestion: category, title, description, purpose, exact query, duplicate check, and evidence or an explicit statement that the query remains unverified.
 
-- What changed.
-- Why the change is useful.
-- Which category is affected.
-- Whether the query was tested and, if so, how.
-- Any known limitations or operator compatibility concerns.
+Maintainers may request clarification, corrections, evidence, or changes before merging.
 
-Small, focused pull requests are easier to review. Maintainers may request changes or decline contributions that lack evidence, duplicate existing material, or create privacy, security, or licensing concerns.
+## Responsible use
+
+Suggest and test queries only against domains and assets you own or are explicitly authorized to assess. Do not use Cerno to retrieve, store, use, or disclose credentials, tokens, private keys, personal data, or confidential material.
+
+Do not publish private vulnerability reports, exposed secrets, or personal-data incidents in public Issues or pull requests. Use an appropriate private reporting channel instead.
 
 ## Licensing contributions
 
-By submitting a contribution, you confirm that you have the right to submit it and agree that, if accepted, your original contribution will be made available under the repository's **CC BY 4.0** license. Do not submit third-party material unless its license permits the intended reuse and the source and license are clearly identified. If a contribution must carry different terms, disclose this before submitting it; maintainers may decline material that cannot be distributed consistently with the repository license.
+By submitting a contribution, you confirm that you have the right to submit it and agree that, if accepted, your original contribution will be made available under the repository's **CC BY 4.0** license. Identify third-party material and its license; do not submit material that cannot legally be redistributed under the repository's terms.
 
-## Responsible disclosure
-
-Do not publish details of an actual vulnerability, private report, exposed secret, or personal-data incident in a pull request. Follow the repository's private reporting instructions or contact the maintainers through an appropriate private channel.
-
-Thank you for helping keep Cerno useful, accurate, and responsible.
+Thank you for helping keep Cerno accurate, useful, and trustworthy.
