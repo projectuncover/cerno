@@ -8,7 +8,7 @@
 
 ## Overview
 
-**Cerno** is an organized and maintainable knowledge base of Google Dorks, search patterns, and search operators designed to support security researchers, penetration testers, and defensive security teams.
+**Cerno** is an organized and maintainable knowledge base of Google Dorks and search patterns designed to support security researchers, penetration testers, and defensive security teams.
 
 It brings together practical search techniques for discovering publicly indexed information, identifying potential exposures, and understanding an organization's external attack surface.
 
@@ -32,163 +32,113 @@ The project is part of **ProjectUncover**.
 
 ## Categories
 
-Cerno organizes its knowledge base into 23 categories.
+Cerno organizes its knowledge base into 23 categories. Each category has an introductory `README.md` and a `DORKS.md` file containing copyable queries with short descriptions.
 
-| Category | Description |
+| Category | Dork collection |
 |---|---|
-| [API](api/) | API documentation, specifications, and related resources. |
-| [Backups](backups/) | Defensive backup exposure awareness and remediation. |
-| [Cloud](cloud/) | Cloud services, resources, and configuration references. |
-| [Config](config/) | Configuration files and publicly indexed configuration references. |
-| [Credentials](credentials/) | Credential exposure awareness and defensive guidance. |
-| [Databases](databases/) | Database exposure indicators and security references. |
-| [Documents](documents/) | Publicly indexed documents and document discovery. |
-| [Endpoints](endpoints/) | Application routes and endpoint discovery. |
-| [Errors](errors/) | Error messages, diagnostic information, and information disclosure. |
-| [Files](files/) | General file discovery and file-type references. |
-| [Git](git/) | Git metadata and repository exposure indicators. |
-| [Headers](headers/) | HTTP headers and server response information. |
-| [Infrastructure](infrastructure/) | Infrastructure, hosting, and deployment references. |
-| [Login](login/) | Authentication interfaces and login-related resources. |
-| [Metadata](metadata/) | Publicly indexed metadata and information disclosure. |
-| [Misconfigurations](misconfigurations/) | Potential security misconfigurations and exposure indicators. |
-| [Ports](ports/) | Indexed references to network services and ports. |
-| [Repositories](repositories/) | Public code repositories and repository discovery. |
-| [Robots](robots/) | robots.txt, sitemap, and crawler-related information. |
-| [Source](source/) | Source code discovery and related resources. |
-| [Subdomains](subdomains/) | Subdomain and hostname discovery. |
-| [Technology](technology/) | Technology stack identification and fingerprinting references. |
-| [Tokens](tokens/) | Token exposure awareness and defensive security guidance. |
-
-Sensitive categories focus on defensive awareness, exposure indicators, and remediation. They are not intended to facilitate the collection or exploitation of credentials, tokens, private data, or confidential files.
+| [API](api/DORKS.md) | API documentation, Swagger UI, and developer references. |
+| [Backups](backups/DORKS.md) | Backup-related indexed references and directory listings. |
+| [Cloud](cloud/DORKS.md) | Cloud storage and content-delivery references. |
+| [Config](config/DORKS.md) | Configuration guides and deployment references. |
+| [Credentials](credentials/DORKS.md) | Credential-related indexed strings and references. |
+| [Databases](databases/DORKS.md) | SQL files, database references, and dump-related pages. |
+| [Documents](documents/DORKS.md) | Document, spreadsheet, and Google Docs references. |
+| [Endpoints](endpoints/DORKS.md) | API endpoint and REST documentation. |
+| [Errors](errors/DORKS.md) | Error messages, filesystem paths, and stack-trace references. |
+| [Files](files/DORKS.md) | File-type and extension-based discovery. |
+| [Git](git/DORKS.md) | Git metadata, configuration, logs, and ignore-file references. |
+| [Headers](headers/DORKS.md) | HTTP security-header references. |
+| [Infrastructure](infrastructure/DORKS.md) | Infrastructure, hosting, network, and deployment references. |
+| [Login](login/DORKS.md) | Login, sign-in, account, and SSO pages. |
+| [Metadata](metadata/DORKS.md) | Metadata, data classification, and governance references. |
+| [Misconfigurations](misconfigurations/DORKS.md) | Directory listings and configuration-related references. |
+| [Ports](ports/DORKS.md) | Indexed references to non-standard service ports. |
+| [Repositories](repositories/DORKS.md) | Public code repository references. |
+| [Robots](robots/DORKS.md) | robots.txt, sitemap, crawler policy, and security.txt references. |
+| [Source](source/DORKS.md) | Source-code documentation and JavaScript asset references. |
+| [Subdomains](subdomains/DORKS.md) | Indexed hostname and subdomain patterns. |
+| [Technology](technology/DORKS.md) | Technology-stack and platform references, including X-Powered-By. |
+| [Tokens](tokens/DORKS.md) | Token- and session-related indexed references. |
 
 ---
 
 ## Getting Started
 
-Cerno is designed to be straightforward to navigate.
+1. Choose a category relevant to your authorized research.
+2. Open its `DORKS.md` file.
+3. Read the short description and purpose of the query.
+4. Replace `{{domain}}` with a domain you own or are explicitly authorized to assess.
+5. Copy the query into the selected search engine.
+6. Review results manually and validate any potential exposure through approved methods.
 
-1. Choose a category relevant to your research.
-2. Review the available search patterns.
-3. Replace documented placeholders with the domain or values of an authorized assessment.
-4. Run the query using the relevant search engine.
-5. Manually verify findings within the scope of your authorization.
+Some queries use additional placeholders, such as `{{ext}}`, which should be replaced as described in the relevant category.
 
-### Example
-
-A basic domain-scoped search:
-
-```text
-site:example.com filetype:pdf
-```
-
-Another example:
-
-```text
-site:example.com "privacy policy"
-```
-
-Replace `example.com` only with a domain you own or are explicitly authorized to assess.
-
-Search results are leads for investigation, not proof of a vulnerability.
-
----
+Search results are leads for investigation, not proof of a vulnerability or current exposure.
 
 ## Search Operators
 
 Search operators are the building blocks of search-based reconnaissance.
 
-Cerno distinguishes between different levels of operator support and reliability.
+Cerno distinguishes between different levels of operator support and reliability:
 
 | Classification | Meaning |
 |---|---|
-| Officially documented | Supported by authoritative search engine documentation. |
+| Officially documented | Supported by authoritative search-engine documentation. |
 | Undocumented | Known or observed syntax without an authoritative support guarantee. |
 | Experimental | Experimental or inconsistently supported behavior. |
 | Deprecated | Previously supported or documented syntax that may no longer work reliably. |
 | Retired | Known to have been discontinued. |
 | Unverified | Not sufficiently tested or confirmed. |
 
-Operator availability and behavior may change over time.
-
----
+Operator availability and behavior may change over time. Do not assume that every operator or wildcard syntax works consistently across search engines.
 
 ## Methodology
 
-Cerno prioritizes structured, reusable, and transparent research material.
+Cerno prioritizes useful, understandable, reproducible, and evidence-based search queries.
 
-Where applicable, entries should include:
+Each dork entry should include:
 
-- A unique identifier.
-- A descriptive title.
-- The associated category.
-- The search query.
-- Required variables and placeholders.
-- Relevant search operators.
-- Intended research purpose.
-- Effectiveness classification.
-- Verification status.
-- Review and update information.
-- References or supporting documentation.
+- A short, descriptive title.
+- A plain-language description of what it searches for.
+- Its intended purpose and research value.
+- A copyable search query.
+- Required placeholders and syntax notes.
+- A validation status and supporting evidence when available.
 
-The goal is not simply to collect search queries, but to maintain useful research material with clear context and limitations.
-
----
+The goal is not simply to collect queries, but to maintain a high-quality reference that explains what each query does and what can reasonably be inferred from its results.
 
 ## Effectiveness and Verification
 
-Not every search query produces consistent results.
+Search-engine indexing, ranking, syntax support, and content availability can change.
 
-Search engine indexing, ranking, syntax support, and content availability can change.
+Cerno does not treat a query as verified merely because it looks syntactically plausible. Contributions should include concrete, reproducible evidence whenever possible.
 
-For this reason, Cerno distinguishes between:
-
-- **Verified:** Tested with documented observations.
-- **Partially effective:** Produces inconsistent or limited results.
+- **Verified:** Relevant results have been observed and documented.
+- **Partially effective:** Results are inconsistent or limited.
 - **Unknown:** Effectiveness has not been established.
-- **Unverified:** Requires further validation.
+- **Unverified:** The query has not been independently validated.
 
-Unverified entries must not be presented as confirmed techniques.
-
-Verification dates and references should be provided whenever available. Testing results should never be fabricated.
-
----
+Search results may be stale, incomplete, or false positives. Verification must never be fabricated.
 
 ## Responsible Use
 
-Cerno is intended exclusively for legitimate and authorized security research.
+Cerno is intended for legitimate and authorized security research.
 
-Use this knowledge base only for:
+Use the queries only for assets you own, systems you are explicitly authorized to assess, approved penetration tests, or bug bounty programs within their published scope.
 
-- Assets you own.
-- Systems you are explicitly authorized to assess.
-- Approved penetration tests.
-- Bug bounty programs within their published scope.
-- Defensive security research and exposure management.
-
-**Do not use Cerno to:**
-
-- Collect passwords, access tokens, session cookies, or private keys.
-- Access confidential or personal information without authorization.
-- Exploit exposed systems or services.
-- Circumvent access controls.
-- Conduct reconnaissance outside an authorized scope.
+Do not use Cerno to retrieve, store, use, or disclose passwords, access tokens, session cookies, private keys, personal information, or confidential data. If a query appears to reveal sensitive material, do not access or copy the material; preserve only the minimum non-sensitive evidence needed and follow the asset owner's reporting process.
 
 The existence of indexed information does not imply permission to access, collect, download, or use it.
 
----
-
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the repository structure, YAML format, severity levels, validation checklist, and pull request guidelines.
+Contributions are welcome. You do not need to edit files or know Git to suggest a dork. Open a GitHub Issue and identify the category, title, description, purpose, exact query, duplicate check, and concrete test evidence where available.
 
----
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution and quality-review process.
 
 ## Disclaimer
 
 Use Cerno only for authorized security research and defensive purposes. Read [DISCLAIMER.md](DISCLAIMER.md) for the full responsible-use, warranty, and third-party service disclaimer.
-
----
 
 ## License
 
@@ -206,6 +156,5 @@ Third-party materials, trademarks, logos, and content identified as belonging to
 
 <p align="center">
   <strong>Cerno</strong><br>
-  <br><br>
-  Part of <strong>ProjectUncover 2026</strong>
+  Part of <strong>ProjectUncover</strong>
 </p>
