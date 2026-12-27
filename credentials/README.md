@@ -14,6 +14,9 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 4. Review results within the approved assessment scope. A search result is not proof of an exposure or vulnerability.
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
+## Priority
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, another key and important step taken by advanced researchers is to index credentials that have been forgotten or accidentally posted online. Reporting a finding here, if it’s truly serious, can range from a minimum of P3/Medium to a P1/Critical. P4/Low and P5/Informational findings are not excluded. It all depends on the nature and purpose of the data found.
+
 ## Quality and verification
 
 Queries without documented test evidence are marked **Not independently verified**. Cerno does not claim that a query works merely because it is syntactically plausible. See the repository's [Contributing guidelines](../CONTRIBUTING.md) to suggest additions or corrections.
