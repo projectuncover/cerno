@@ -14,6 +14,10 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 4. Review results within the approved assessment scope. A search result is not proof of an exposure or vulnerability.
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
+## Priority
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, the exposure of tokens and sessions is usually a valid and concrete security issue; therefore, it would be classified as a P4/P3, Low, or Medium, or it could have a greater impact, depending on the circumstances. It can help identify exposed sessions, exposed tokens, and sessions that are not properly managed.
+
 ## Quality and verification
 
 Queries without documented test evidence are marked **Not independently verified**. Cerno does not claim that a query works merely because it is syntactically plausible. See the repository's [Contributing guidelines](../CONTRIBUTING.md) to suggest additions or corrections.
