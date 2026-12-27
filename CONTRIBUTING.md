@@ -1,8 +1,8 @@
 # Contributing to Cerno
 
-Thank you for helping improve Cerno.
+Cerno is a community-maintained collection of advanced search operators for authorized security research, defensive reconnaissance, and exposure management. The priority is quality over quantity: every accepted dork should be understandable, relevant, non-duplicated, and supported by evidence whenever possible.
 
-Cerno is a community-maintained collection of Google search queries and search operators for authorized security research, defensive reconnaissance, and exposure management. The priority is quality over quantity: every accepted dork should be understandable, relevant, non-duplicated, and supported by evidence whenever possible.
+Thank you for helping improve Cerno.
 
 ## The simplest way to contribute
 
@@ -16,19 +16,19 @@ Before submitting, check that the query is not already present in the selected c
 
 Please provide:
 
-1. **Category** — the existing Cerno category where the dork belongs.
-2. **Title** — a short, descriptive heading.
-3. **Description** — what the query searches for, in plain language.
-4. **Purpose** — what the query is useful for and why it belongs in Cerno.
-5. **Exact dork** — the search query, including placeholders such as `{{domain}}` where appropriate.
-6. **Evidence** — concrete, reproducible information showing whether the query returns relevant results.
-7. **Limitations** — search engine used, known operator limitations, false positives, or other relevant caveats.
+1. **Category**: the existing Cerno category where the dork belongs.
+2. **Title**: a short, descriptive heading.
+3. **Description**: what the query searches for, in plain language.
+4. **Purpose**: what the query is useful for and why it belongs in Cerno.
+5. **Exact dork**: the search query, including placeholders such as `{{domain}}` where appropriate.
+6. **Evidence**: concrete, reproducible information showing whether the query returns relevant results.
+7. **Limitations**: search engine used, known operator limitations, false positives, or other relevant caveats.
 
 ## Evidence and verification
 
 Cerno aims to distinguish plausible-looking syntax from queries that have actually been shown to work.
 
-When testing a dork, include as much of the following as can safely be shared:
+When testing a search operator, include as much of the following as can safely be shared:
 
 - Search engine and date tested.
 - Confirmation that the domain or asset was owned by you or explicitly authorized for the test.
@@ -42,7 +42,7 @@ If concrete evidence is not available, say so. A suggestion may be discussed as 
 
 ## Duplicate and quality checks
 
-Before a dork is accepted, maintainers and contributors should check:
+Before an advanced search operator is accepted, maintainers and contributors should check:
 
 - Whether the same query already exists in the category.
 - Whether an equivalent query already exists in another category.
@@ -58,8 +58,8 @@ Minor wording differences do not necessarily make a query unique. Avoid adding d
 
 Each category has two files:
 
-- `README.md` — category introduction, purpose, and usage guidance.
-- `DORKS.md` — the category's titles, descriptions, queries, and validation notes.
+- `README.md`: category introduction, purpose, and usage guidance.
+- `DORKS.md`: the category's titles, descriptions, queries, and validation notes.
 
 Add each dork to the relevant `DORKS.md` using this simple format:
 
@@ -73,9 +73,10 @@ Add each dork to the relevant `DORKS.md` using this simple format:
 ```text
 site:{{domain}} "example phrase"
 ```
-
+```
 **Validation:** Tested / Not independently verified.
 **Evidence:** Briefly describe the test evidence or link to a sanitized attachment.
+```
 ```
 
 Keep queries easy to copy. Do not add backslashes to escape ordinary double quotes inside the fenced query block.
@@ -101,3 +102,4 @@ Do not publish private vulnerability reports, exposed secrets, or personal-data 
 By submitting a contribution, you confirm that you have the right to submit it and agree that, if accepted, your original contribution will be made available under the repository's **CC BY 4.0** license. Identify third-party material and its license; do not submit material that cannot legally be redistributed under the repository's terms.
 
 Thank you for helping keep Cerno accurate, useful, and trustworthy.
+```
