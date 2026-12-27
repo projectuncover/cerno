@@ -14,6 +14,9 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 4. Review results within the approved assessment scope. A search result is not proof of an exposure or vulnerability.
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
+## Priority
+In Vulnerability Disclosure (VDP) or Bug Bounty programs, it’s useful to determine whether a service also uses GitLab or GitHub to understand what information it publishes; you can then carefully search the repositories for exposed keys or other secrets. The classification often varies depending on what is found: it can range from P5/Informational if only GitHub or GitLab is present, to P4/Low for minimal configurations, but can rise to P3/P2 (Medium or High) or even P1/Critical based on what is exposed and what the service considers important. This can help identify unintended exposures and secrets.
+
 ## Quality and verification
 
 Queries without documented test evidence are marked **Not independently verified**. Cerno does not claim that a query works merely because it is syntactically plausible. See the repository's [Contributing guidelines](../CONTRIBUTING.md) to suggest additions or corrections.
