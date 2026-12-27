@@ -14,6 +14,9 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 4. Review results within the approved assessment scope. A search result is not proof of an exposure or vulnerability.
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
+## Priority
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, the voluntary disclosure or publication of metadata is not a security issue. If reported, it would be classified as a P5/Information. Rather, it can be used for reconnaissance and to study a program’s structure.
+
 ## Quality and verification
 
 Queries without documented test evidence are marked **Not independently verified**. Cerno does not claim that a query works merely because it is syntactically plausible. See the repository's [Contributing guidelines](../CONTRIBUTING.md) to suggest additions or corrections.
