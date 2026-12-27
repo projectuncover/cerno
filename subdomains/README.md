@@ -16,7 +16,7 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 
 ## Priority
 
-In Vulnerability Disclosure Programs (VDP) or Bug Bounty programs, domain enumeration is not in itself a vulnerability or a security issue, so it would be classified as a P5/Informational. It can, however, be helpful during the reconnaissance phase and for discovering abandoned domains that might conceal secrets, unauthorized access, or missing security measures.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, domain enumeration is not in itself a vulnerability or a security issue, so it would be classified as a P5/Informational. It can, however, be helpful during the reconnaissance phase and for discovering abandoned domains that might conceal secrets, unauthorized access, or missing security measures.
 
 ## Quality and verification
 
