@@ -1,20 +1,18 @@
 # Cerno
 
 <p align="left">
-  A modern, continuously evolving knowledge base of Google Dorks and search operators for authorized security research, reconnaissance, and exposure discovery.
+  A useful and modern collection of advanced search operators for experts and independent professionals engaged in penetration testing, reconnaissance, and the protection of sensitive data and its integrity.
 </p>
 
 ---
 
 ## Overview
 
-**Cerno** is an organized and maintainable knowledge base of Google Dorks and search patterns designed to support security researchers, penetration testers, and defensive security teams.
+**Cerno** is an organized and maintainable collection of advanced search operators to support security researchers, penetration testers, and defensive security teams.
 
 It brings together practical search techniques for discovering publicly indexed information, identifying potential exposures, and understanding an organization's external attack surface.
 
 Cerno aims to make search-based reconnaissance more accessible, structured, transparent, and reproducible.
-
-The project is part of **ProjectUncover**.
 
 ## Contents
 
@@ -142,7 +140,7 @@ Use Cerno only for authorized security research and defensive purposes. Read [DI
 
 ## License
 
-Unless otherwise noted, the original Cerno knowledge base content in this repository—including its documentation and the selection and arrangement of its query collection—is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+Unless otherwise noted, the original Cerno knowledge base content in this repository, including its documentation and the selection and arrangement of its query collection, is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
 You are free to share and adapt this material, including for commercial purposes, provided you give appropriate credit, link to the license, and indicate if changes were made.
 
@@ -156,6 +154,6 @@ Third-party materials, trademarks, logos, and content identified as belonging to
 
 <p align="center">
   <strong>Cerno</strong><br>
-  © <strong>ProjectUncover</strong>
+  <strong>ProjectUncover</strong>
   <strong>2026</strong>
 </p>
