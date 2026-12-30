@@ -30,12 +30,13 @@ Cerno aims to make search-based reconnaissance more accessible, structured, tran
 
 ## Categories
 
-Cerno organizes its knowledge base into 23 categories. Each category has an introductory `README.md` and a `DORKS.md` file containing copyable queries with short descriptions.
+Cerno organizes its knowledge base into 27 categories. Each category has an introductory `README.md` and a `DORKS.md` file containing copyable queries with short descriptions.
 
 | Category | Dork collection |
 |---|---|
 | [API](api/DORKS.md) | API documentation, Swagger UI, and developer references. |
 | [Backups](backups/DORKS.md) | Backup-related indexed references and directory listings. |
+| [Camera](camera/DORKS.md) | Camera-management references, device documentation, and administrative-page indicators. |
 | [Cloud](cloud/DORKS.md) | Cloud storage and content-delivery references. |
 | [Config](config/DORKS.md) | Configuration guides and deployment references. |
 | [Credentials](credentials/DORKS.md) | Credential-related indexed strings and references. |
@@ -51,12 +52,15 @@ Cerno organizes its knowledge base into 23 categories. Each category has an intr
 | [Metadata](metadata/DORKS.md) | Metadata, data classification, and governance references. |
 | [Misconfigurations](misconfigurations/DORKS.md) | Directory listings and configuration-related references. |
 | [Ports](ports/DORKS.md) | Indexed references to non-standard service ports. |
+| [PHI](phi/DORKS.md) | Protected health information terminology, healthcare privacy, and clinical-data governance references. |
+| [PII](pii/DORKS.md) | Personal-data terminology, privacy documentation, and PII governance references. |
 | [Repositories](repositories/DORKS.md) | Public code repository references. |
 | [Robots](robots/DORKS.md) | robots.txt, sitemap, crawler policy, and security.txt references. |
 | [Source](source/DORKS.md) | Source-code documentation and JavaScript asset references. |
 | [Subdomains](subdomains/DORKS.md) | Indexed hostname and subdomain patterns. |
 | [Technology](technology/DORKS.md) | Technology-stack and platform references, including X-Powered-By. |
 | [Tokens](tokens/DORKS.md) | Token- and session-related indexed references. |
+| [Windows IIS / ASP.NET](windows-iis-aspnet/DORKS.md) | IIS and ASP.NET technology fingerprints, routes, and deployment references. |
 
 ---
 
