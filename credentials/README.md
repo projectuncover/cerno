@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, another key and important step taken by advanced researchers is to index credentials that have been forgotten or accidentally posted online. Reporting a finding here, if it’s truly serious, can range from a minimum of P3/Medium to a P1/Critical. P4/Low and P5/Informational findings are not excluded. It all depends on the nature and purpose of the data found.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, a search result that merely mentions credential-related terms is not a vulnerability (P5/Informational). A confirmed exposure of a credential that is inactive, invalid, or already revoked may be P4/Low depending on the surrounding disclosure. Exposure of a valid, limited-scope account may range from P3/Medium to P2/High, while privileged, shared, production, or broadly reusable credentials can reach P1/Critical. Severity depends on validity, privileges, scope, and demonstrable impact. Do not attempt to use discovered credentials; report the evidence through the approved channel.
 
 ## Quality and verification
 

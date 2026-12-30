@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding endpoints and their documentation can be useful primarily for reconnaissance and simple testing, but to find vulnerabilities, you need to dig deeper. Usually, if reported, it would be classified as P5/Informational or, in very specific cases, P4/Low.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, discovering API routes or endpoint documentation is typically reconnaissance (P5/Informational), since endpoints are often intended to be discoverable. An unintended endpoint disclosure with meaningful internal details may be P4/Low. A confirmed authorization weakness, access to data outside the user's permissions, or an endpoint that allows unauthorized state changes may range from P3/Medium to P1/Critical, depending on the operation, privilege level, and impact. The existence of an endpoint does not by itself establish a vulnerability.
 
 ## Quality and verification
 

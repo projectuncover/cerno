@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding references to databases or database files is always helpful: attempting SQLI, NOSQLI, and similar attacks is the best approach. It’s also helpful to understand how the database works and where to focus your efforts. It’s often a critical and extremely important service. If you report an issue here, you can receive a severity rating ranging from P4/Low to P1/Critical.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying a database technology, SQL file reference, or database-related page is normally reconnaissance (P5/Informational). An unintentionally exposed database artifact or administrative interface may be P4/Low or P3/Medium if it reveals non-sensitive structure or limited information. Unauthorized access to live records, sensitive datasets, or database administration functions may range from P2/High to P1/Critical, depending on confidentiality, integrity, scale, and access level. A database fingerprint or indexed filename alone does not demonstrate access or impact.
 
 ## Quality and verification
 
