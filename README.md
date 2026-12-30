@@ -1,7 +1,5 @@
-# Cerno
-
-<p align="left">
-  A useful and modern collection of advanced search operators for experts and independent professionals engaged in penetration testing, reconnaissance, and the protection of sensitive data and its integrity.
+<p align="center">
+  <img src="./CernoGitHubIcon.webp" alt="Cerno" width="100%" />
 </p>
 
 ---
