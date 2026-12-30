@@ -1,4 +1,6 @@
-![Cerno banner](./CernoGitHubIcon.webp)
+<p align="center">
+  <img src="./CernoGitHubIcon.svg" alt="CERNO" width="75%" />
+</p>
 
 ---
 
