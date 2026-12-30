@@ -1,63 +1,63 @@
 # Windows IIS / ASP.NET Dorks
 
-These queries support technology identification and surface mapping for Windows-hosted IIS and ASP.NET applications. They do not establish vulnerability or version status.
+These queries support technology identification and surface mapping for Windows-hosted IIS and ASP.NET applications.
 
-## 1. Microsoft IIS references
+## 1. connectionstrings.config files with passwords
 
-Find indexed pages that mention the Microsoft-IIS server identifier.
+Find exposed connection string configuration files.
 
 ```text
-site:{{domain}} "Microsoft-IIS"
+site:{{domain}} "connectionstrings.config" "password"
 ```
 
 **Validation:** Not independently verified.
 
-## 2. ASP.NET references
+## 2. web.config files with connection strings
 
-Find pages that mention ASP.NET.
+Identify ASP.NET configuration files exposing connection strings.
 
 ```text
-site:{{domain}} "ASP.NET"
+site:{{domain}} "web.config" "connectionString" "password"
 ```
 
 **Validation:** Not independently verified.
 
-## 3. ASP.NET Core references
+## 3. IIS server pages with web.config references
 
-Find pages that mention ASP.NET Core.
+Find IIS-related pages mentioning web.config.
 
 ```text
-site:{{domain}} "ASP.NET Core"
+site:{{domain}} intitle:"IIS Windows Server" "web.config"
 ```
 
 **Validation:** Not independently verified.
 
-## 4. ASP.NET route indicators
+## 4. Configuration files with <connectionStrings> and password
 
-Find indexed URLs containing the ASP.NET page extension.
+Find config files exposing database credentials.
 
 ```text
-site:{{domain}} inurl:aspx
+site:{{domain}} "<connectionStrings>" "password=" filetype:config
 ```
 
 **Validation:** Not independently verified.
 
-## 5. IIS deployment documentation
+## 5. Config files with machineKey values
 
-Find public documentation that refers to IIS or Internet Information Services deployment.
+Identify configurations with machineKey (dangerous if exposed).
 
 ```text
-site:{{domain}} ("IIS" OR "Internet Information Services") ("deployment" OR "documentation")
+site:{{domain}} "machineKey" "validationKey" "decryptionKey" filetype:config
 ```
 
 **Validation:** Not independently verified.
 
-## 6. web.config references
+## 6. web.config with connectionString on education domains
 
-Find indexed references to the ASP.NET web.config configuration file. Do not open or download configuration content.
+Find web.config files exposing connection strings in academic environments.
 
 ```text
-site:{{domain}} "web.config"
+site:{{domain}} "web.config" "connectionString"
 ```
 
 **Validation:** Not independently verified.
