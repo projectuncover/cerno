@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="./CernoGitHubIcon.svg" alt="CERNO" width="75%" />
-</p>
-
----
-
 ## Overview
 
 **Cerno** is an organized and maintainable collection of advanced search operators to support security researchers, penetration testers, and defensive security teams.
