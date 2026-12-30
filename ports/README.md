@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding open ports related to critical services can help you infiltrate the system and uncover serious vulnerabilities. Depending on what you find and are able to access, the vulnerabilities typically range from P4/Low up to P2/High.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying a service port or indexed reference to an alternate web interface is generally reconnaissance (P5/Informational); search indexing does not prove that the port is reachable. A confirmed exposed service with unnecessary information disclosure or weak configuration may be P4/Low or P3/Medium. An unauthenticated administrative service, access to sensitive resources, or a service that enables system compromise may range from P2/High to P1/Critical. Severity depends on the service, exposure, access controls, and demonstrated impact.
 
 ## Quality and verification
 

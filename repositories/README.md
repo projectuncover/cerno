@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure (VDP) or Bug Bounty programs, it’s useful to determine whether a service also uses GitLab or GitHub to understand what information it publishes; you can then carefully search the repositories for exposed keys or other secrets. The classification often varies depending on what is found: it can range from P5/Informational if only GitHub or GitLab is present, to P4/Low for minimal configurations, but can rise to P3/P2 (Medium or High) or even P1/Critical based on what is exposed and what the service considers important. This can help identify unintended exposures and secrets.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying a public code-hosting platform or repository is usually P5/Informational when publication is intended. An accidentally public internal repository or source tree may be P4/Low or P3/Medium depending on the confidentiality of the code and information disclosed. Confirmed exposure of active credentials, signing material, proprietary data, or code that enables compromise may reach P2/High or P1/Critical. Severity depends on whether the repository was intended to be public and on the sensitivity and practical impact of its contents. Do not use any discovered secrets or access resources outside the authorized scope.
 
 ## Quality and verification
 

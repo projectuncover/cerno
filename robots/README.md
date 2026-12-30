@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding security files, robots.txt files, and sitemaps can help you understand a website’s structure, identify paths that aren’t indexed, and get a clear overview. This is usually classified as P5/Informational. It can help you identify hidden endpoints or unindexed pages.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, the presence of robots.txt, sitemap.xml, or security.txt is normally P5/Informational; these files are public discovery mechanisms, not access controls. A listed path or disallowed URL is not itself a vulnerability. If the referenced resource is independently confirmed to expose confidential information or an access-control flaw, assess that underlying issue separately, typically from P4/Low through P1/Critical depending on sensitivity and impact. Do not treat crawler directives as permission to access restricted resources.
 
 ## Quality and verification
 
