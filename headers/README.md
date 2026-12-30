@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying security and configuration headers helps determine which vulnerabilities to target and how, and whether, it is possible to chain them together. The severity can therefore range from P5/Informational to P2/High, depending on how successfully an expert is able to bypass the security measures.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying HTTP security headers is primarily a diagnostic activity (P5/Informational). A missing or weak header is commonly P5/Informational or P4/Low on its own, depending on the application and the protection it provides. A demonstrable exploit such as clickjacking, script injection made possible by an ineffective Content Security Policy, or a chain that bypasses a meaningful browser security control may be P3/Medium or P2/High. Higher severity requires a clear, reproducible impact; header presence or absence alone should not be treated as proof of exploitability.
 
 ## Quality and verification
 

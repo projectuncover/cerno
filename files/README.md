@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, discovering various types of files in different formats can lead to vulnerabilities, unauthorized access, or the exposure of sensitive information. If reported, the severity ranges from P5/Informational to P1/Critical.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, discovering files in different formats can help identify unintended publication, but a file's presence or extension alone is not a vulnerability (P5/Informational). An exposed file containing non-sensitive internal material may be P4/Low; confidential documents or limited personal information may be P3/Medium or P2/High. Broad exposure of regulated data, sensitive records, credentials, or material that enables system compromise may reach P1/Critical. Severity depends on the file's contents, access restrictions, volume, and impact. Do not download or retain sensitive files to validate a finding.
 
 ## Quality and verification
 

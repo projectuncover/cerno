@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding error messages or old messages that are indexed by Google can help you understand the directory structure, internal files, and technologies used. Usually, it’s best to try combining your findings with other information to test for LFI or RCE. Otherwise, if too much information is exposed, you could still report it as a P4/Low, potentially escalating it to a P1/Critical. Unfortunately, these are often classified as P5/Informational. Take a close look at what’s actually exposed.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, generic error messages and stack traces are usually P5/Informational or P4/Low when they reveal only routine diagnostics. Detailed traces that disclose internal paths, framework versions, source locations, or implementation details may be P4/Low or P3/Medium if they materially assist further testing. Exposure of secrets, sensitive request data, or information that enables a separate exploitable issue can raise severity to P2/High or P1/Critical. Severity should be based on the disclosed information and demonstrated impact, not on the presence of an error message alone.
 
 ## Quality and verification
 

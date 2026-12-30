@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding exposed or publicly accessible Git files can be useful and interesting depending on the context, such as exposed configurations or names that are private or should not actually be public. If reported, the severity is typically rated between P4/Low and P2/High.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding a public GitHub/GitLab repository or ordinary Git reference is generally P5/Informational when publication is intentional. Unintended exposure of repository metadata, internal commit history, or source code may be P4/Low or P3/Medium depending on what it reveals. Exposure of proprietary code, sensitive configuration, or security-relevant design details may increase the impact; confirmed disclosure of active secrets or material that enables compromise may reach P2/High or P1/Critical. Do not clone or inspect private data or attempt to use any discovered secret; rely on minimal, non-sensitive evidence.
 
 ## Quality and verification
 
