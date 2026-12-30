@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding APIs or paths involving APIs and knowing how to use them is most useful for reconnaissance and testing logical vulnerabilities. However, if there is a truly serious issue, the severity typically ranges from P4/Low to P2/High, though it may include P1/Critical or even P5/Informational.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, discovering API documentation, Swagger interfaces, or endpoint references is generally reconnaissance rather than a vulnerability by itself (P5/Informational). An unintended public API specification or disclosure of non-sensitive implementation details may be P4/Low. A confirmed authorization flaw, exposure of sensitive API data, or unauthorized access to business-critical operations may range from P3/Medium to P1/Critical, depending on the data, privileges, and impact. Documentation being public does not by itself establish that the API is vulnerable.
 
 ## Quality and verification
 

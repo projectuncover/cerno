@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding configurations and settings is usually useful only for reconnaissance and gathering useful information: if reported, it is typically classified as a P5/Informational.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, public configuration guides, sample files, and deployment documentation are generally informational (P5) and useful for understanding an application's setup. Exposure of a live configuration file or environment-specific settings may be P4/Low or P3/Medium when it reveals meaningful internal details. Confirmed disclosure of credentials, signing keys, connection strings, or security-critical settings may reach P2/High or P1/Critical. Severity depends on whether the information is active, sensitive, and capable of enabling further access; a documentation example alone is not proof of exposure.
 
 ## Quality and verification
 

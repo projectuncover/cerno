@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding configurations or backup files, whether exposed or not, depending on how the service handles them, can vary in severity depending on the data contained in the backup: PII or trivial information. The severity, therefore, ranges from P5/Informational to P1/Critical.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, an indexed reference to a backup or directory listing is not sufficient to establish a vulnerability (P5/Informational). An unintentionally accessible backup containing non-sensitive operational material may be P4/Low or P3/Medium. Exposure of personal data, confidential business information, database contents, credentials, or cryptographic material can raise the severity to P2/High or P1/Critical, depending on sensitivity, volume, and reuse potential. Assessment should rely on minimal non-sensitive evidence; do not download or inspect backup contents.
 
 ## Quality and verification
 

@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, finding cloud vulnerabilities or exposed configurations has become a serious issue. It depends on what is reported, but the severity levels typically range from P5/Informational to P1/Critical.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying a cloud provider, storage hostname, CDN, or public asset is usually reconnaissance (P5/Informational). A confirmed cloud configuration weakness that exposes non-sensitive resources may be P4/Low or P3/Medium. Unauthorized access to confidential objects, writable storage, sensitive backups, or cloud management capabilities may range from P2/High to P1/Critical, depending on data sensitivity, access level, and potential impact. A provider reference or indexed URL alone does not prove that a resource is public, writable, or misconfigured.
 
 ## Quality and verification
 
