@@ -1,63 +1,63 @@
 # Camera Dorks
 
-These queries focus on camera-platform documentation, device-management references, and potential administrative-page indicators. They intentionally do not target live video feeds or direct stream URLs.
+These queries focus on camera-platform documentation, device-management references, and potential administrative-page indicators.
 
-## 1. IP-camera documentation
+## 1. Axis camera live view page
 
-Find public support or documentation pages that mention IP cameras.
+Find the standard Axis live view page.
 
 ```text
-site:{{domain}} "IP camera" ("documentation" OR "support")
+site:{{domain}} inurl:/view.shtml
 ```
 
 **Validation:** Not independently verified.
 
-## 2. Network-camera configuration
+## 2. Axis camera index view
 
-Find documentation references for network-camera configuration.
+Find the Axis camera index page.
 
 ```text
-site:{{domain}} "network camera" ("configuration" OR "manual")
+site:{{domain}} inurl:"/view/index.shtml"
 ```
 
 **Validation:** Not independently verified.
 
-## 3. Camera-management platforms
+## 3. Axis camera live view title
 
-Find pages referring to camera-management or video-management systems.
+Identify pages with the classic Axis live view title.
 
 ```text
-site:{{domain}} ("camera management" OR "video management system")
+site:{{domain}} intitle:"Live View / - AXIS"
 ```
 
 **Validation:** Not independently verified.
 
-## 4. NVR and DVR references
+## 4. Axis camera view/view.shtml
 
-Find manuals or integration documentation mentioning network or digital video recorders.
+Find Axis camera view directory pages.
 
 ```text
-site:{{domain}} ("NVR" OR "DVR") ("manual" OR "integration")
+site:{{domain}} inurl:view/view.shtml
 ```
 
 **Validation:** Not independently verified.
 
-## 5. ONVIF and RTSP integration
+## 5. Axis camera MJPEG stream
 
-Find public documentation mentioning camera interoperability or streaming protocols.
+Find exposed Axis MJPEG streams.
 
 ```text
-site:{{domain}} ("ONVIF" OR "RTSP") ("documentation" OR "integration")
+site:{{domain}} inurl:"axis-cgi/mjpg"
 ```
 
 **Validation:** Not independently verified.
 
-## 6. Camera-administration page indicators
+## 6. Axis camera JPEG stream
 
-Identify indexed pages on the authorized domain whose URL or page text refers to camera administration or login. Do not attempt to authenticate or access a device.
+Find exposed Axis JPEG snapshot streams.
 
 ```text
-site:{{domain}} inurl:camera ("login" OR "admin")
+site:{{domain}} inurl:axis-cgi/jpg
 ```
 
 **Validation:** Not independently verified.
