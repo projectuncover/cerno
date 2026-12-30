@@ -1,63 +1,63 @@
 # PII Dorks
 
-These queries identify indexed references to PII governance, privacy documentation, and data-handling practices. They are not designed to retrieve personal records or individual identifiers.
+These queries identify indexed references to PII governance, privacy documentation, and data-handling practices.
 
-## 1. Personally identifiable information references
+## 1. Excel files with dates of birth and SSN
 
-Find pages that explicitly discuss personally identifiable information.
+Find .xlsx files containing typical PII fields.
 
 ```text
-site:{{domain}} "personally identifiable information"
+site:{{domain}} filetype:xlsx "date of birth" "ssn"
 ```
 
 **Validation:** Not independently verified.
 
-## 2. PII policy and classification
+## 2. CSV files with student lists, DOB, and email
 
-Find policy, handling, or classification references that use the PII acronym.
+Identify .csv files with student contact data.
 
 ```text
-site:{{domain}} "PII" ("policy" OR "handling" OR "classification")
+site:{{domain}} filetype:csv "student" "dob" "email"
 ```
 
 **Validation:** Not independently verified.
 
-## 3. Personal data protection
+## 3. Excel files with employee data
 
-Find pages discussing personal-data protection and privacy.
+Find .xlsx files with employee personal details.
 
 ```text
-site:{{domain}} "personal data" ("privacy" OR "protection")
+site:{{domain}} filetype:xlsx "employee" "date of birth" "address"
 ```
 
 **Validation:** Not independently verified.
 
-## 4. Data-subject rights
+## 4. Legacy Excel files with name, SSN, DOB
 
-Find privacy notices and pages describing data-subject rights.
+Find older .xls files containing PII.
 
 ```text
-site:{{domain}} "data subject" ("privacy notice" OR "rights")
+site:{{domain}} filetype:xls "name" "ssn" "dob"
 ```
 
 **Validation:** Not independently verified.
 
-## 5. Customer-data governance
+## 5. PDF student lists with dates of birth
 
-Find public documentation about customer-data governance or retention.
+Identify PDF documents listing students with DOB.
 
 ```text
-site:{{domain}} "customer data" ("governance" OR "retention")
+site:{{domain}} filetype:pdf "student list" "date of birth"
 ```
 
 **Validation:** Not independently verified.
 
-## 6. Employee-data privacy
+## 6. CSV personnel files with social security numbers
 
-Find public references to employee-data privacy and retention practices.
+Find CSV files with personnel and SSN data.
 
 ```text
-site:{{domain}} "employee data" ("privacy" OR "retention")
+site:{{domain}} filetype:csv "personnel" "social security"
 ```
 
 **Validation:** Not independently verified.
