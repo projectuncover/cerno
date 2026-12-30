@@ -17,7 +17,7 @@ Search for indexed references to Microsoft Internet Information Services (IIS), 
 4. Review results for technology-identification and inventory purposes.
 5. Do not retrieve or inspect configuration files, stack traces, connection strings, credentials, or other sensitive values. Report suspected exposure through the asset owner's approved process.
 
-## Scope and responsible handling
+## Priority
 
 A technology fingerprint is not proof of a vulnerability or a specific software version. Search results may be incomplete or misleading. Do not use this category to obtain secrets or to access application resources beyond the approved scope.
 

@@ -18,7 +18,7 @@ The queries focus on terminology and governance references. They are not intende
 4. Review only non-sensitive page metadata and public policy documentation.
 5. If results suggest health information may be exposed, do not open, download, copy, or retain the material. Report the potential exposure through the asset owner's approved process.
 
-## Scope and responsible handling
+## Priority
 
 A match for PHI, patient information, or clinical data does not establish that protected health information is exposed. Do not use this category to search for patient names, medical record numbers, diagnoses, treatment details, or other individual-level health information. Follow the repository's [Responsible Use](../README.md#responsible-use) guidance.
 

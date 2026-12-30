@@ -18,7 +18,7 @@ The queries identify documentation and exposure indicators, not personal records
 4. Review only non-sensitive page metadata and public documentation.
 5. If results suggest personal data may be exposed, do not open, download, copy, or retain the records. Report the potential exposure through the asset owner's approved process.
 
-## Scope and responsible handling
+## Priority
 
 A match for PII or personal data does not prove that personal information is exposed. Do not use this category to search for identity numbers, account details, addresses, contact details, or other individual-level identifiers. Follow the repository's [Responsible Use](../README.md#responsible-use) guidance.
 

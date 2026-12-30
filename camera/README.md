@@ -19,7 +19,7 @@ This category deliberately excludes queries intended to locate unauthenticated l
 4. Review results only within the approved scope; do not attempt to access a camera or video stream.
 5. Report suspected exposure using the asset owner's approved process, retaining only non-sensitive evidence.
 
-## Scope and responsible handling
+## Priority
 
 A camera-related result does not prove that a device is exposed or accessible. Do not access, record, redistribute, or attempt to bypass authentication on camera interfaces or video feeds. Do not use these queries against third-party devices or locations.
 
