@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, misconfigurations are one of the easiest and safest ways to ensure that a reported security issue is valid and accepted: incorrect, exposed, or configurations that should not be public. This is where advanced researchers really shine. Typically, the severity ranges from P4/Low to P1/Critical.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, a misconfiguration should be assessed by its demonstrated effect rather than by the configuration detail alone. Low-impact issues such as unnecessary directory listings or non-sensitive public defaults are commonly P4/Low or P5/Informational. Exposure of internal resources, confidential information, or weak access controls may range from P3/Medium to P2/High. A configuration flaw that enables broad unauthorized access, privilege escalation, or compromise of critical systems may reach P1/Critical. Severity depends on exploitability, scope, and the sensitivity of the affected resources.
 
 ## Quality and verification
 

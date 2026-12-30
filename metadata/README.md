@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, the voluntary disclosure or publication of metadata is not a security issue. If reported, it would be classified as a P5/Information. Rather, it can be used for reconnaissance and to study a program’s structure.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, public metadata, classification labels, and ordinary document properties are usually P5/Informational and can support reconnaissance. Metadata that unintentionally reveals internal usernames, private hostnames, confidential project details, or limited personal information may be P4/Low or P3/Medium depending on sensitivity and context. Disclosure of highly sensitive personal or business information, or metadata that enables account or system compromise, may reach P2/High or P1/Critical. Severity depends on what the metadata actually reveals; routine public metadata is not a vulnerability by itself.
 
 ## Quality and verification
 

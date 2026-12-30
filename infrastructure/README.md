@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, mapping and gathering information about the infrastructure can be helpful for reconnaissance and data collection, but if reported, it is usually classified as P5/Informational and rarely as P4/Low, except in special cases.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying hosting providers, network architecture, infrastructure names, and deployment patterns is usually reconnaissance (P5/Informational). Disclosure of non-sensitive internal architecture details may be P4/Low when it meaningfully increases risk. A confirmed exposed management plane, insecure service configuration, or unauthorized access to infrastructure resources may range from P3/Medium to P1/Critical, depending on privileges, reachability, and business impact. Infrastructure references alone do not prove that a service is reachable or vulnerable.
 
 ## Quality and verification
 
