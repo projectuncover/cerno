@@ -21,7 +21,7 @@ This category deliberately excludes queries intended to locate unauthenticated l
 
 ## Priority
 
-A camera-related result does not prove that a device is exposed or accessible. Do not access, record, redistribute, or attempt to bypass authentication on camera interfaces or video feeds. Do not use these queries against third-party devices or locations.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying camera platforms, device models, or management documentation may provide useful attack-surface context, but technology disclosure alone is generally P5/Informational or P4/Low. A confirmed exposure of a camera-management interface may range from P3/Medium to P2/High depending on the access controls and capabilities exposed. Unauthorized access to live footage, recordings, or camera controls can have serious privacy and physical-security implications and may reach P1/Critical, especially when multiple devices or sensitive locations are affected. Final severity depends on the program's rules and demonstrated impact. Do not access or view camera feeds to validate a finding; use only non-sensitive evidence and the asset owner's reporting process.
 
 ## Quality and verification
 

@@ -19,7 +19,7 @@ Search for indexed references to Microsoft Internet Information Services (IIS), 
 
 ## Priority
 
-A technology fingerprint is not proof of a vulnerability or a specific software version. Search results may be incomplete or misleading. Do not use this category to obtain secrets or to access application resources beyond the approved scope.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying IIS or ASP.NET technologies, framework details, and deployment references can help assess an application's external attack surface. Technology disclosure alone is usually P5/Informational or P4/Low, particularly when it reveals only common platform details. More significant findings, such as a confirmed security misconfiguration or unintended exposure of application configuration, may range from P3/Medium to P2/High. A verified exposure that enables compromise, such as disclosure of valid credentials or cryptographic secrets, may reach P1/Critical. Final severity depends on exploitability, demonstrated impact, and the program's rules; a technology fingerprint or search result alone is not proof of a vulnerability.
 
 ## Quality and verification
 

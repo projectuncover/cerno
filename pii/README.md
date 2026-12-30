@@ -20,7 +20,7 @@ The queries identify documentation and exposure indicators, not personal records
 
 ## Priority
 
-A match for PII or personal data does not prove that personal information is exposed. Do not use this category to search for identity numbers, account details, addresses, contact details, or other individual-level identifiers. Follow the repository's [Responsible Use](../README.md#responsible-use) guidance.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, discovering publicly indexed files or pages that contain personally identifiable information (PII) may indicate a privacy breach, inadequate data handling, or unintended disclosure. The severity depends on the sensitivity, volume, identifiability, and accessibility of the information: references to privacy policies or data-classification terms are generally P5/Informational, while limited exposure of real personal data may range from P4/Low to P3/Medium. Broad exposure of highly sensitive or directly identifying personal records may reach P2/High or P1/Critical. Final severity depends on the program's rules and the demonstrated impact. A search result alone is not proof of exposure; do not open, collect, or retain personal records.
 
 ## Quality and verification
 

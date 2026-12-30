@@ -20,7 +20,7 @@ The queries focus on terminology and governance references. They are not intende
 
 ## Priority
 
-A match for PHI, patient information, or clinical data does not establish that protected health information is exposed. Do not use this category to search for patient names, medical record numbers, diagnoses, treatment details, or other individual-level health information. Follow the repository's [Responsible Use](../README.md#responsible-use) guidance.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, discovering publicly indexed material that may contain Protected Health Information (PHI) can indicate a serious privacy and data-protection issue. The severity depends on the sensitivity and volume of the health information, how readily identifiable the patients are, and the potential impact on affected individuals: references to healthcare policies or PHI terminology are generally P5/Informational, while limited exposure of actual patient information may range from P3/Medium to P2/High. Broad exposure of identifiable medical records or highly sensitive health information may reach P1/Critical. Final severity depends on the program's rules and the demonstrated impact. A search result alone is not proof of exposure; do not open, collect, or retain patient information.
 
 ## Quality and verification
 
