@@ -16,7 +16,7 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 
 ## Priority
 
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, domain enumeration is not in itself a vulnerability or a security issue, so it would be classified as a P5/Informational. It can, however, be helpful during the reconnaissance phase and for discovering abandoned domains that might conceal secrets, unauthorized access, or missing security measures.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying subdomains is normally reconnaissance (P5/Informational), not a vulnerability by itself. A subdomain that reveals internal naming or non-sensitive environment details may be P4/Low in specific contexts. A confirmed dangling DNS record or abandoned subdomain that can be claimed by an unauthorized party may range from P2/High to P1/Critical depending on the domain's trust, affected users, and potential for phishing, cookie exposure, or content injection. Severity requires verification of the actual takeover condition; enumeration alone does not demonstrate it.
 
 ## Quality and verification
 

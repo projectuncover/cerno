@@ -15,7 +15,8 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 5. Do not retrieve, retain, or disclose sensitive information. Follow the asset owner's reporting process.
 
 ## Priority
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, disclosing too much detailed information about the technologies used would typically be classified as a P4, Low (especially if they are deprecated, overly detailed, or unnecessarily disclosed). This can help gather information about a target and determine what to attack and which CVEs or CWEs to focus on.
+
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, identifying a technology, framework, server header, or platform is generally P5/Informational and useful for asset inventory. More detailed or unnecessary disclosure of technology information may be P4/Low in context, particularly where it confirms a deprecated or unsupported component. A confirmed vulnerable component or exploitable implementation flaw may range from P3/Medium to P1/Critical depending on exploitability and impact. A technology fingerprint does not reliably establish the installed version, patch level, or vulnerability status.
 
 ## Quality and verification
 

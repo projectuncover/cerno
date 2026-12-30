@@ -16,7 +16,7 @@ The category's search queries are maintained in [`DORKS.md`](DORKS.md). Each ent
 
 ## Priority
 
-In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, the exposure of tokens and sessions is usually a valid and concrete security issue; therefore, it would be classified as a P4/P3, Low, or Medium, or it could have a greater impact, depending on the circumstances. It can help identify exposed sessions, exposed tokens, and sessions that are not properly managed.
+In Vulnerability Disclosure Programs (VDPs) or Bug Bounty programs, a page that merely mentions tokens or sessions is not a vulnerability (P5/Informational). An exposed token that is expired, invalid, or non-sensitive may be P4/Low depending on context. A valid token with limited scope may range from P3/Medium to P2/High, while a privileged session token or credential that enables account takeover, access to sensitive data, or administrative actions may reach P1/Critical. Severity depends on validity, scope, privileges, lifetime, and demonstrated impact. Do not use, replay, or test discovered tokens; report the minimum non-sensitive evidence through the approved channel.
 
 ## Quality and verification
 
