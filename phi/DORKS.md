@@ -1,63 +1,63 @@
 # PHI Dorks
 
-These queries identify indexed references to healthcare privacy, PHI handling, and clinical-data governance. They are not designed to retrieve patient records or individual health information.
+These queries identify indexed references to healthcare privacy, PHI handling, and clinical-data governance.
 
-## 1. Protected health information references
+## 1. PDF documents with medical record numbers
 
-Find pages that explicitly discuss protected health information.
+Find PDFs containing patient medical record identifiers.
 
 ```text
-site:{{domain}} "protected health information"
+site:{{domain}} filetype:pdf "patient" "medical record number"
 ```
 
 **Validation:** Not independently verified.
 
-## 2. PHI policy and classification
+## 2. Excel files with patient DOB and medical record
 
-Find policy, handling, or classification references that use the PHI acronym.
+Identify .xlsx files with patient clinical data.
 
 ```text
-site:{{domain}} "PHI" ("policy" OR "handling" OR "classification")
+site:{{domain}} filetype:xlsx "patient" "date of birth" "medical record"
 ```
 
 **Validation:** Not independently verified.
 
-## 3. Health-information privacy
+## 3. CSV files with patient MRN and diagnosis
 
-Find pages discussing privacy or security controls for health information.
+Find .csv files containing patient diagnosis and identifiers.
 
 ```text
-site:{{domain}} "health information" ("privacy" OR "security")
+site:{{domain}} filetype:csv "patient" "mrn" "diagnosis"
 ```
 
 **Validation:** Not independently verified.
 
-## 4. Patient-information protection
+## 4. Excel files with patient name, DOB, and medical record
 
-Find privacy notices and data-protection documentation referring to patient information.
+Identify .xlsx files with full patient identifiers.
 
 ```text
-site:{{domain}} "patient information" ("privacy notice" OR "data protection")
+site:{{domain}} filetype:xlsx "patient name" "date of birth" "medical record"
 ```
 
 **Validation:** Not independently verified.
 
-## 5. Clinical-data governance
+## 5. HIPAA-related PDFs with PHI references
 
-Find public documentation about clinical-data governance or security.
+Find PDFs discussing HIPAA and mentioning patient PHI.
 
 ```text
-site:{{domain}} "clinical data" ("governance" OR "security")
+site:{{domain}} inurl:hipaa filetype:pdf "protected health information" "patient"
 ```
 
 **Validation:** Not independently verified.
 
-## 6. Medical-records policy
+## 6. Clinical PDFs with patient DOB and MRN
 
-Find policy and access-control documentation that references medical records.
+Identify clinical documentation containing patient identifiers.
 
 ```text
-site:{{domain}} "medical records" ("policy" OR "access control")
+site:{{domain}} filetype:pdf "clinical" "patient" "dob" "mrn"
 ```
 
 **Validation:** Not independently verified.
